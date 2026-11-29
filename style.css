@@ -1,0 +1,58 @@
+@font-face {
+  font-family: caca; /* set name */
+  src: url("minecraft_font.ttf"); /* url of the font */
+}
+
+body {
+    font-family:caca,Arial; 
+    cursor: url("Cursor1.png") 8 8, pointer;
+    background-image: url('forgSpin2.gif');
+}
+
+body:active {
+
+  cursor: url("Cursor2.png") 8 8, pointer;
+
+}
+
+
+.mainIcon{
+    content:url("forgIconBEEG.png");
+    height: 150px;
+    width: 150px;
+}
+
+.mainIcon:hover{
+    content:url("forgHoverBEEG.png");
+}
+
+.mainIcon:active{
+    content:url("forgSqueeshedBEEG.png");
+}
+
+.Title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Titre{
+    padding-left: 50px;
+    font-size: 80px;
+    color: #54cc24; 
+    text-shadow: -6px -6px 0 #000, 6px -6px 0 #000, -6px 6px 0 #000, 6px 6px 0 #000;
+}
+
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+
+.meme{
+    height: 500px;
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+}
